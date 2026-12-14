@@ -33,7 +33,7 @@ One way to analyse CMIP7 data on Gadi is in a JupyterLab session, which you can 
 
 ??? info "Where to analyse and save your outputs"
     - **Read CMIP7 data directly on NCI.** It's already on NCI, so there's no need to copy it anywhere. Copying wastes your storage allocation and can leave you with outdated versions.
-    - **Save outputs to your own project.** You can't write to the CMIP7 data projects. Use your compute project's `/scratch` area for temporary files (files there are deleted automatically after 90 days if left unused) and its `/g/data` area for anything you want to keep.
+    - **Save outputs to your own project.** You can't write to the CMIP7 data projects. Use your compute project's `/scratch` area for temporary files (files not accessed for 100 days are moved to quarantine and then deleted; see [Gadi /scratch file management](https://opus.nci.org.au/spaces/Help/pages/156434436/Gadi+scratch+File+Management)) and its `/g/data` area for anything you want to keep.
 
     For everything else, including logging in via SSH, running batch jobs and checking your storage and compute usage, see [NCI's user documentation](https://opus.nci.org.au).
 
